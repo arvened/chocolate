@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "unit": "EUR per kg, median",
  "shops": {
   "PL": 7,
@@ -13,7 +13,7 @@
    "format": "bar",
    "eur_kg": 77.06,
    "shops": 7,
-   "products": 609
+   "products": 608
   },
   {
    "country": "PL",
@@ -27,8 +27,8 @@
    "country": "PL",
    "type": "milk",
    "format": "bar",
-   "eur_kg": 51.45,
-   "shops": 6,
+   "eur_kg": 29.19,
+   "shops": 7,
    "products": 415
   },
   {
