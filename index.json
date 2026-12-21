@@ -4,7 +4,7 @@
  "shops": {
   "PL": 7,
   "DE": 9,
-  "FR": 13
+  "FR": 12
  },
  "groups": [
   {
@@ -27,7 +27,7 @@
    "country": "PL",
    "type": "milk",
    "format": "bar",
-   "eur_kg": 56.64,
+   "eur_kg": 51.58,
    "shops": 6,
    "products": 393
   },
@@ -69,7 +69,7 @@
    "format": "bar",
    "eur_kg": 46.43,
    "shops": 3,
-   "products": 31
+   "products": 34
   },
   {
    "country": "FR",
@@ -77,7 +77,7 @@
    "format": "bar",
    "eur_kg": 73.5,
    "shops": 8,
-   "products": 177
+   "products": 176
   },
   {
    "country": "FR",
@@ -140,6 +140,6 @@
   "Slovakia": -8.2,
   "Slovenia": -9.4
  },
- "cocoa_futures_30d_pct": 16.7,
+ "cocoa_futures_30d_pct": 10.2,
  "policy": "policy.html"
 }
