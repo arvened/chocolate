@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "unit": "EUR per kg, median",
  "shops": {
   "PL": 8,
@@ -13,7 +13,7 @@
    "format": "bar",
    "eur_kg": 78.3,
    "shops": 7,
-   "products": 622
+   "products": 624
   },
   {
    "country": "PL",
@@ -29,7 +29,7 @@
    "format": "bar",
    "eur_kg": 77.49,
    "shops": 7,
-   "products": 416
+   "products": 414
   },
   {
    "country": "PL",
