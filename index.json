@@ -11,7 +11,7 @@
    "country": "PL",
    "type": "dark",
    "format": "bar",
-   "eur_kg": 77.97,
+   "eur_kg": 78.11,
    "shops": 5,
    "products": 614
   },
@@ -19,7 +19,7 @@
    "country": "PL",
    "type": "dark",
    "format": "bulk",
-   "eur_kg": 31.51,
+   "eur_kg": 31.57,
    "shops": 5,
    "products": 127
   },
@@ -27,7 +27,7 @@
    "country": "PL",
    "type": "milk",
    "format": "bar",
-   "eur_kg": 51.52,
+   "eur_kg": 51.62,
    "shops": 6,
    "products": 392
   },
@@ -35,7 +35,7 @@
    "country": "PL",
    "type": "milk",
    "format": "bulk",
-   "eur_kg": 24.7,
+   "eur_kg": 24.75,
    "shops": 3,
    "products": 88
   },
@@ -125,6 +125,6 @@
   "Slovakia": -8.2,
   "Slovenia": -9.4
  },
- "cocoa_futures_30d_pct": 4.9,
+ "cocoa_futures_30d_pct": 1.5,
  "policy": "policy.html"
 }
