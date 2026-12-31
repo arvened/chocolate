@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "unit": "EUR per kg, median",
  "shops": {
   "PL": 8,
@@ -11,7 +11,7 @@
    "country": "PL",
    "type": "dark",
    "format": "bar",
-   "eur_kg": 78.03,
+   "eur_kg": 78.84,
    "shops": 7,
    "products": 624
   },
@@ -19,9 +19,9 @@
    "country": "PL",
    "type": "dark",
    "format": "bulk",
-   "eur_kg": 35.21,
-   "shops": 5,
-   "products": 127
+   "eur_kg": 38.22,
+   "shops": 4,
+   "products": 126
   },
   {
    "country": "PL",
@@ -29,7 +29,7 @@
    "format": "bar",
    "eur_kg": 77.23,
    "shops": 7,
-   "products": 415
+   "products": 411
   },
   {
    "country": "PL",
@@ -53,7 +53,7 @@
    "format": "bar",
    "eur_kg": 71.43,
    "shops": 3,
-   "products": 138
+   "products": 139
   },
   {
    "country": "DE",
